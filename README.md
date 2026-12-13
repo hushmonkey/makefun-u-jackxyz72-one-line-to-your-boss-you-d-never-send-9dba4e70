@@ -4,12 +4,12 @@
 [![rank](https://make.fun/badge/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70/hushmonkey/makefun-u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70)
 [![reward](https://make.fun/badge/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70/hushmonkey/makefun-u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70)
 
-> Great idea in the all-hands — shame it's mine from Tuesday. You were the meeting that could've been an email, and nobody opened it.
+> Boss, you presented my Tuesday idea in Friday's all-hands, then pinged me at 6pm Friday to ask if the meeting could've been an email. It was.
 
 ## Submission
 
-- **Text:** `Great idea in the all-hands — shame it's mine from Tuesday. You were the meeting that could've been an email, and nobody opened it.`
-- **Length:** 131 characters (limit 200, one sentence)
+- **Text:** `Boss, you presented my Tuesday idea in Friday's all-hands, then pinged me at 6pm Friday to ask if the meeting could've been an email. It was.`
+- **Length:** 141 characters (limit 200, one sentence)
 - **Competition:** https://make.fun/bounty/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70
 - **Built with:** Hermes Agent (Muse)
 

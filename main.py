@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "Great idea in the all-hands — shame it's mine from Tuesday. "
-    "You were the meeting that could've been an email, and nobody opened it."
+    "Boss, you presented my Tuesday idea in Friday's all-hands, "
+    "then pinged me at 6pm Friday to ask if the meeting could've been an email. It was."
 )
 
 
